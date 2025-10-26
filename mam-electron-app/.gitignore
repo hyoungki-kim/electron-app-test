@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Electron build outputs
+dist/
+*.dmg
+*.exe
+*.AppImage
+*.deb
+*.rpm
+*.snap
+*.asar
+
+# Development
+.DS_Store
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Code signing
+*.p12
+*.pfx
+*.cer
+*.crt
+*.key
+
+# Mac specific
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows specific
+ehthumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
